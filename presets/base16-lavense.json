@@ -1,0 +1,20 @@
+{
+	"black":        "#4c143e",
+	"dark_blue":    "#a3b7f3",
+	"dark_green":   "#80d16e",
+	"dark_cyan":    "#54d1bc",
+	"dark_red":     "#f49ab6",
+	"dark_magenta": "#d0a4f0",
+	"dark_yellow":  "#deb250",
+	"gray":         "#bca3b2",
+	"dark_gray":    "#5b1f4b",
+	"blue":         "#a3b7f3",
+	"green":        "#80d16e",
+	"cyan":         "#54d1bc",
+	"red":          "#f49ab6",
+	"magenta":      "#d0a4f0",
+	"yellow":       "#deb250",
+	"white":        "#cdc4c9",
+	"screen_colors": "gray,black",
+	"popup_colors":  "dark_magenta,white"
+}
